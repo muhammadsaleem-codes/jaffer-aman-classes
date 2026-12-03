@@ -9,7 +9,6 @@
 // Ek fruits ka array banao. pop() use karke last fruit remove karo aur updated array print karo.
 // var fruits = ["banana", "apple", "watermelon", "pine apple", "graps"];
 // fruits.pop()
-// fruits.pop()
 // console.log(fruits);
 
 // Q=3
@@ -34,6 +33,7 @@
 // Ek students array banao. Pehle push() se 3 students add karo aur phir pop() se last student remove karo.
 
 // var student = ['muhammad', "ahmed ", "bilal ahmed", "gul ahmed",];
+// student.push("hassan ahmed", "zubair ali", "hasnain arif");
 // student.pop();
 // console.log(student);
 
@@ -129,12 +129,10 @@
 
 // Q=15
 
-// 15. Kisi bhi number ka table 1 se 10 tak print karo.
-// for(var i= 1; i<=10; i++){
-//     console.log(i + " x " + i + " = " + (i * i));
+// var tableNumber = 5;
+// for(var i = 1; i <= 10; i++){
+//     console.log(tableNumber + " x " + i + " = " + (tableNumber * i));
 // }
-
-
 
 // Q=16
 
@@ -152,7 +150,7 @@
 
 // 17. 1 se 50 tak jitne numbers 5 se completely divide hote hain unko print karo.
 
-// for(var i =0; i<=50; i++){
+// for(var i = 1; i<=50; i++){
 //     if(i % 5 ==0){
 //         console.log(i);
 //     }
@@ -183,7 +181,7 @@
 // 20. Ek loop banao jo 1 se 20 tak chale. Agar number 10 ho jaye to break use karke loop stop kar do.
 
 // for(var i = 1 ; i <= 20;   i++){
-//     if(i >= 10){
+//     if(i > 10){
 //         break;
 //     }
 //     console.log(i);
@@ -258,7 +256,7 @@
 
 // Ek array mein 10 numbers rakho. Loop use karke check karo ke kaun se numbers 5 se divisible hain.
 
-// var number = [10, 20, 40, 50, 60, 70, 21, 23, 45, 56, 11, 9];
+// var number = [10, 20, 40, 50, 60, 70, 21, 23, 45, 56, ];
 
 // for(var i = 0; i <number.length; i++){
 //     if(number[i] % 5 == 0){
@@ -382,12 +380,12 @@
 // 36. Ek function banao jo kisi number ka table print kare.
 
 // function table() {
-//     for(var i = 1; i<=10; i++){
-//         console.log(i+ " X " + i + " = " + (i * 2)); 
+//     var tableNumber = 5;
+//     for(var i = 1; i <= 10; i++){
+//         console.log(tableNumber + " X " + i + " = " + (tableNumber * i));
 //     }
 // }
-
-// table()
+// table();
 
 // Q=37
 
@@ -396,13 +394,14 @@
 
 
 // function evenNumber() {
-//     for (let i = 1; i<=20; i++) {
-//         if(i % 2 == 0){
-//             console.log("Even Number :", i);
+//   var usernumber = +prompt("enter you are number")
+//         if(usernumber % 2 == 0){
+//             console.log("Even Number :", usernumber);
 //         }
-//     }
-
-// }
+//         else{
+//             console.log("Odd Number :", usernumber);
+//         }
+//       }
 
 // evenNumber()
 
@@ -450,7 +449,7 @@
 
 // function informations() {
 //     var userName = prompt("enter you are name")
-//     var userAge = prompt("enter you are name")
+//     var userAge = prompt("enter you are Age")
 //     console.log("you are name is :", userName, " you are ", userAge, " old");
 
 // }
@@ -694,9 +693,10 @@
 
 
 // function getWelcome() {
-//     var userName = document.getElementById('welcomeUser').value;
-//     console.log("welcome to my website", userName);
+//     var userName = document.getElementById("welcomeUser").value;
+//     document.getElementById("result").textContent = "Welcome " + userName;
 // }
+
 
 
 
@@ -709,16 +709,18 @@
 // Button click par check karo ke number even hai ya odd.
 // Result HTML mein show karo.
 
+
 // function checkEvenOdd() {
-//     var evenOrOddNumber =document.getElementById('EvenOddChecker');
-//     var toNumber =Number(evenOrOddNumber.value)
-//     if(toNumber % 2 === 0){
-//    document.writeln("<h1> " +"it is a Even Number :" + toNumber + "</h1> ");
-//     }
-//     else{
-//         document.writeln("<h1> " +"it is a Odd Number :" + toNumber + "</h1> "); 
+//     var evenOrOddNumber = document.getElementById("EvenOddChecker");
+//     var toNumber = Number(evenOrOddNumber.value);
+
+//     if (toNumber % 2 === 0) {
+//         document.getElementById("result").innerHTML = "Even Number: " + toNumber;
+//     } else {
+//         document.getElementById("result").innerHTML = "Odd Number: " + toNumber;
 //     }
 // }
+
 
 
 // Q=56
@@ -730,10 +732,13 @@
 // Button click hone par uska table 1 se 10 tak HTML mein show karo.
 // Is question mein loop use karna zaroori hai.
 
+
 // function multiplicationTable() {
-//     var getNumber = document.getElementById("multiplicationTable").value;
-//     for(var i = 1; i<=10; i++){
-//         document.writeln("<h1> " + i + " X " + i + " = " +(i * getNumber) + "</h1> ");
+//     var getNumber = Number(document.getElementById("multiplicationTable").value);
+//     var output = document.getElementById("result");
+//     output.innerHTML = "";
+//     for (var i = 1; i <= 10; i++) {
+//         output.innerHTML += "<h3>" + getNumber + " X " + i + " = " + (getNumber * i) + "</h3>";
 //     }
 // }
 
@@ -748,17 +753,18 @@
 // Loop use karke tamam students ke names HTML mein show karo.
 
 
-// function studentRegistration() {
-//     var  registrationArray =[]
-//     var userName = document.getElementById('userName').value;
-//     var userEmail = document.getElementById('userEmail').value;
-//     var userpassword = document.getElementById('userPassword').value;
-//     registrationArray.push(userName, userEmail, userpassword)
-//     console.log(registrationArray);
-//    for(var i = 0; i<registrationArray.length; i++){
-//     document.writeln("<h1> "+ registrationArray[i] +"</h1> ");
-//    } 
-// }
+//
+var registrationArray = [];
+function studentRegistration() {
+    var userName = document.getElementById("userName").value;
+    registrationArray.push(userName);
+    var output = document.getElementById("result");
+    output.innerHTML = "";
+    for (var i = 0; i < registrationArray.length; i++) {
+        output.innerHTML += "<h3>" + registrationArray[i] + "</h3>";
+    }
+}
+
 
 
 // Q = 58
@@ -769,11 +775,14 @@
 // Updated students list HTML mein show karo.
 
 
+// 
+// var student = ["Muhammad","Ahmed","Bilal","Hassan", "Hussain"];
 // function studentremoval() {
-//     var student = ['muhammad', "ahmed ", "bilal ahmed", "gul ahmed", "hussain ahmed"];
-//     student.pop()
+//     student.pop();
+//     var output = document.getElementById("result");
+//     output.innerHTML = "";
 //     for (var i = 0; i < student.length; i++) {
-//         document.writeln("<h1>" + student[i] + "</h1>")
+//         output.innerHTML += "<h3>" + student[i] + "</h3>";
 //     }
 // }
 
@@ -787,12 +796,10 @@
 // Button click hone par input ki existing value change karke Saylani Mass IT Training set karo.
 
 
+//
 // function welcometSMIT() {
-//     var getInputValue =document.getElementById('Saylani').value = "Saylani Mass IT Training"
-//     document.writeln("<h1>"+getInputValue + "</h1>");
-
+//     document.getElementById("Saylani").value = "Saylani Mass IT Training";
 // }
-
 
 
  // Q=60
@@ -806,27 +813,40 @@
 
 
 
-function calculater(){
-    var num1 = document.getElementById("num1")
-    var num2 = document.getElementById("num2")
-    var operator= document.getElementById("operator")
-      if(operator.value === "+"){
-        console.log(+num1.value + +num2.value)
-      }
-      else if(operator.value === "-"){
-        console.log(+num1.value - +num2.value)
 
-      }
-      else if (operator.value === "*"){
-        console.log(+num1.value * +num2.value)
 
-      }
+// the best project of all time of my assignments
+function addition() {
+    var num1 = Number(document.getElementById("num1").value);
+    var num2 = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = num1 + num2;
+}
+function subtraction() {
+    var num1 = Number(document.getElementById("num1").value);
+    var num2 = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = num1 - num2;
+    
+}
 
-      else if(operator.value === "/"){
-        console.log(+num1.value / +num2.value)
-      }
-      else{
-        console.log("invalid");
-        
-      }
+function multiplication() {
+    var num1 = Number(document.getElementById("num1").value);
+    var num2 = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerHTML = num1 * num2;
+}
+
+
+function modules() {
+    var num1 = Number(document.getElementById('num1').value)
+    var num2 = Number(document.getElementById('num2').value)
+    document.getElementById('result').innerHTML = num1 % num2
+
+}
+function division() {
+    var num1 = Number(document.getElementById("num1").value);
+    var num2 = Number(document.getElementById("num2").value);
+    if (num2 === 0) {
+        document.getElementById("result").innerHTML = "Cannot divide by zero";
+    } else {
+        document.getElementById("result").innerHTML = num1 / num2;
+    }
 }

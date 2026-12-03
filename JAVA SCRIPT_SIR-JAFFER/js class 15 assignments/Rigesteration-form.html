@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+
+    <style>
+        html, body {
+            height: 100%;
+            width: 100%;
+            background-color: rgb(99, 211, 238);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button {
+            padding: 10px 29px;
+            margin-top: 6px;
+            border-radius: 10px;
+        }
+
+        input:focus{
+            background-color: lightblue;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="from">
+
+    <label>
+        Full Name <br>
+        <input type="text" placeholder="Enter Your Full Name"
+            id="fullName"
+            onblur="studentRegisterForm()">
+        <br>
+        <label id="fullNameLabel" style="font-size: 12px; color: red;"></label>
+    </label>
+
+    <br>
+
+    <label>
+        Email <br>
+        <input type="text" placeholder="Enter Your Email"
+            id="userEmail"
+            onblur="studentRegisterForm()">
+        <label id="email-Label"></label>
+    </label>
+
+    <br>
+
+    <label>
+        Password <br>
+        <input type="password" placeholder="Enter Your Password"
+            id="userPassword"
+            onblur="studentRegisterForm()">
+        <br>
+        <label id="PasswordLabel" style="font-size: 12px; color: red;"></label>
+    </label>
+
+    <br>
+
+    <label>
+        Confirm Password <br>
+        <input type="password" placeholder="Confirm Password"
+            id="Confirm-password"
+            onblur="studentRegisterForm()">
+        <br>
+        <label id="ConfirmLabel"  style="
+        font-size: 12px;
+        color: red;
+        "></label>
+    </label>
+
+    <br>
+
+    <button id="subBtn" onclick="studentRegisterForm()">Submit</button>
+
+</div>
+
+<script src="./app.js"></script>
+
+</body>
+</html>

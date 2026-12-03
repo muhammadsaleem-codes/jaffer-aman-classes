@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h1{
+            margin-bottom: 40px;
+            font-size: 40px;
+            box-shadow: -1px -1px 12px white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Develop By Muhammad Saleem</h1>
+    
+    <div class="main">
+        <input type="text" placeholder="enter ur Val" id="input">
+       <div class="table">
+         <table>
+            <tr>
+                <td onclick="clearOne('C')">C</td>
+                <td onclick="clearAll('AC')">AC</td>
+                <td onclick="calculater('%')">%</td>
+                <td class="yellow" onclick="calculater('00')" >00</td>
+            </tr>
+              <tr>
+                <td onclick="calculater(7)">7</td>
+                <td onclick="calculater(8)">8</td>
+                <td onclick="calculater(9)">9</td>
+                <td class="yellow" onclick="calculater('*')">X</td>
+            </tr>
+            <tr>
+                <td onclick="calculater(4)">4</td>
+                <td onclick="calculater(5)">5</td>
+                <td onclick="calculater(6)">6</td>
+                <td class="yellow" onclick="calculater('-')">-</td>
+            </tr>
+            <tr>
+                <td onclick="calculater(1)">1</td>
+                <td onclick="calculater(2)">2</td>
+                <td onclick="calculater(3)">3</td>
+                <td class="yellow" onclick="calculater('+')">+</td>
+            </tr>
+              <tr>
+                <td onclick="calculater('/')">/</td>
+                <td onclick="calculater(0)">0</td>
+                <td onclick="calculater('.')">.</td>
+                <td class="yellow raduis" onclick="myCalculater('=')">=</td>
+            </tr>
+        </table>
+       </div>
+    </div>
+
+
+
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid gray;
+}
+label{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+a{
+    font-size: 18px;
+
+}
+
+img{
+    height: 250px;
+    width: 250px;
+}
+.imges{
+    background-color: blanchedalmond;
+    border: 1px solid gray;
+    height: max-content;
+    width: max-content;
+    padding: 10px;
+    margin: 19px auto;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.btn{
+    width: max-content;
+    margin-left: 85px;
+    padding: 10px;
+    margin-top: 3px;
+    border-radius: 10px;
+    border: 1px solid black;
+
+}
+
+ .from{
+    height: 70vh;
+    background-color: white !important;
+    width:500px ;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.from #subBtn{
+    margin-left: 40%;
+    width: max-content;
+} 

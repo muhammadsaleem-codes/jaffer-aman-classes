@@ -5,7 +5,7 @@
 // var discount = 10;
 // var discountAmount =(totalAmount * discount) /100;
 // var finelAmount = totalAmount
-//   finelAmount -=discountAmount;
+// finelAmount -=discountAmount;
 // console.log("total Amount is", totalAmount);
 // console.log(" you have a dicount here ", discountAmount);
 // console.log("ur finel amount is here " , finelAmount);
